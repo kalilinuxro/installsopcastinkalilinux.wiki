@@ -14,7 +14,7 @@ Instalare Sopcast Player on Kali Linux 2018
 Atenție!!!! Tutorialul este pentru varianta Sopcast architecture i386.
 Daca doriți sa instalați pe architecture x64 trebuie sa rulați mai întâi de toate următoarea comanda:
 
-**## dpkg --add-architecture i386**
+**dpkg --add-architecture i386**
 
 
 Pasul 1
